@@ -1,0 +1,8 @@
+cellpose>=4.3
+segment-anything
+torch
+opencv-python
+scikit-image
+pandas
+matplotlib
+tifffile
